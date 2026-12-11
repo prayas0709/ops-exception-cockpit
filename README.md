@@ -30,7 +30,7 @@ Northwind's ops staff reconcile three exports by hand: orders, shipments and inv
 
 ## Results on the sample data
 
-408 order rows read, 394 loaded, 14 quarantined. 109 exceptions found (36 late, 24 no shipment, 35 invoice mismatch, 14 no invoice). Tests check that every planted problem in `data/injected_manifest.json` is found and that clean invoices produce no false mismatches. Full numbers: [docs/data_quality_report.md](docs/data_quality_report.md).
+408 order rows read, 394 loaded, 14 quarantined. 109 exceptions found as of 2026-12-01 (36 late, 24 no shipment, 35 invoice mismatch, 14 no invoice); the late count grows with the reference date, so a run today reports 113. Tests check that every planted problem in `data/injected_manifest.json` is found and that clean invoices produce no false mismatches. Full numbers: [docs/data_quality_report.md](docs/data_quality_report.md).
 
 ## Run it
 
