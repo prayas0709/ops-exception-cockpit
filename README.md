@@ -8,6 +8,14 @@ A small internal tool that finds the orders an operations team would otherwise m
 
 ![Dashboard](docs/img/dashboard.png)
 
+## Front-end build
+
+The page ships plain JavaScript. `web/src/app.jsx` is the source; `web/app.js` is compiled from it with Babel ahead of time, so nothing transforms JSX in the browser:
+
+```bash
+npm install && npm run build
+```
+
 ## The client problem
 
 Northwind's ops staff reconcile three exports by hand: orders, shipments and invoices. Late deliveries, orders with no shipment, missing invoices and invoice amounts that don't match the order all slip through. This tool does that reconciliation on load and gives the team one queue to work from.

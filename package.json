@@ -1,0 +1,14 @@
+{
+  "name": "ops-exception-cockpit-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build step for the cockpit's React front end: JSX is compiled ahead of time, so the page ships plain JavaScript.",
+  "scripts": {
+    "build": "babel web/src/app.jsx --presets @babel/preset-react -o web/app.js"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.24.0",
+    "@babel/core": "^7.24.0",
+    "@babel/preset-react": "^7.23.0"
+  }
+}
