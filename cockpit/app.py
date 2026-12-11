@@ -84,6 +84,11 @@ def make_app(db_path=":memory:", data_dir: Path = ROOT / "data") -> FastAPI:
     @app.get("/")
     def index():
         return FileResponse(ROOT / "web" / "index.html")
+
+    @app.get("/app.js")
+    def app_bundle():
+        # The front end is compiled ahead of time; only the bundle is served.
+        return FileResponse(ROOT / "web" / "app.js", media_type="application/javascript")
     return app
 
 app = make_app(os.environ.get("COCKPIT_DB", ":memory:"))
